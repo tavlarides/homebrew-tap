@@ -1,8 +1,8 @@
 cask "font-tasevka" do
-  version "build-9.1"
-  sha256 "50dba5c303ab1b85f4a797badcbd56e6ad4246c779e3213b3f9d53887d8acf27"
+  version "build-11.1"
+  sha256 "d637f67b72a222709473bc7d7ea268fbc7bb078a521200f0a16215351431b8f6"
 
-  url "https://github.com/tavlarides/custom-iosevka-nerd-font/releases/download/build-9.1/Tasevka-latest.zip"
+  url "https://github.com/tavlarides/custom-iosevka-nerd-font/releases/download/build-11.1/Tasevka-latest.zip"
   name "Tasevka"
   desc "Custom Iosevka Nerd Font with hand-picked glyph variants"
   homepage "https://github.com/tavlarides/custom-iosevka-nerd-font"
